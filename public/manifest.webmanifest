@@ -1,0 +1,12 @@
+{
+  "name": "PASCAL 83 Alumni Association",
+  "short_name": "PASCAL 83",
+  "description": "Pantheerankave High School Alumni Association",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fa",
+  "theme_color": "#102a43",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
